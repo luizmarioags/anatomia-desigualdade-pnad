@@ -1,0 +1,8 @@
+﻿arquivo,md5
+"config/config.R","b9409c49e9d7fc796a09c4d2ec8ca799"
+"run_sensibilidade_lonely.R","818f4ae4b3013145e2b42289d52dc0fc"
+"R/00_utility.R","0d4835c817c2f3195a2e76fd1d198b0f"
+"R/01_load_data.R","778d73f86f794a167ba35e2ca03602f7"
+"R/02_prepare.R","bfcfb088c6694d611eebf071fe5d2680"
+"R/03_theil_taylor.R","bd43173d990e698d15c2ce4b9b2057cc"
+"R/04_process.R","df35c953dc27b00a08b5bd26a7c4eddc"

@@ -1,0 +1,11 @@
+﻿ano,universo,conceito,denominador,n_base,c_demografico_out,c_fora_forca,c_sem_raca,c_zero_original,c_ausente_original,c_negativo,c_nao_finito,c_domicilio_invalido,n_final
+2019,"A (figuras)","ETP","base anual total; condicoes independentes (sobrepostas)",443790,208939,230297,44,6582,260779,0,0,NA,145861
+2019,"A (figuras)","ETT","base anual total; condicoes independentes (sobrepostas)",443790,208939,230297,44,6344,260715,0,0,NA,146113
+2019,"A (figuras)","ETF","base anual total; condicoes independentes (sobrepostas)",443790,208939,230297,44,4433,173126,0,0,NA,152676
+2019,"A (figuras)","ETRPC","base anual total; condicoes independentes (sobrepostas)",443790,209056,230297,44,NA,NA,NA,NA,344138,64023
+2019,"A (figuras)","EDTPC","base anual total; condicoes independentes (sobrepostas)",443790,209056,230297,44,7226,158,0,0,NA,166552
+2019,"B (monografia)","ETP","base anual total; condicoes independentes (sobrepostas)",443790,84800,NA,44,6582,260779,0,0,NA,176405
+2019,"B (monografia)","ETT","base anual total; condicoes independentes (sobrepostas)",443790,84800,NA,44,6344,260715,0,0,NA,176707
+2019,"B (monografia)","ETF","base anual total; condicoes independentes (sobrepostas)",443790,84800,NA,44,4433,173126,0,0,NA,262681
+2019,"B (monografia)","EDTPC","base anual total; condicoes independentes (sobrepostas)",443790,158,NA,44,7226,158,0,0,NA,436362
+2019,"B (monografia)","HTRPC","base anual total; condicoes independentes (sobrepostas)",443790,158,NA,44,NA,NA,NA,NA,339045,104574

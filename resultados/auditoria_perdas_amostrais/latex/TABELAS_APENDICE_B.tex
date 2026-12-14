@@ -1,0 +1,154 @@
+% ===========================================================================
+% TABELAS DO APÊNDICE B — Auditoria quantitativa das perdas amostrais
+% Projeto TCC_PNAD_2026 — gerado automaticamente por scripts/auditoria_perdas_amostrais.R
+% NÃO inserir na monografia sem revisão. Requer \usepackage{booktabs}.
+% Incluir com \input{TABELAS_APENDICE_B.tex} após o preâmbulo.
+% ===========================================================================
+
+\begin{table}[!htbp]
+\centering
+\caption{Perdas amostrais por conceito de rendimento efetivo -- 2025, universo de 25 a 64 anos na força de trabalho}
+\label{tab:apendiceB_perdas_2025}
+\footnotesize
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Conceito & Pot.\ elegíveis & Sem raça & Zero orig. & Ausente orig. & Outros rend. & Dom.\ inválido & Final & Ret.\ (\%) \\
+\midrule
+ETP & 159.457 & 30 & 3.708 & 8.951 & 0 & 0 & 146.768 & 92,0 \\
+ETT & 159.457 & 30 & 3.554 & 8.926 & 0 & 0 & 146.947 & 92,2 \\
+ETF & 159.457 & 30 & 2.450 & 5.589 & 0 & 0 & 151.388 & 94,9 \\
+ETRPC & 159.374 & 30 & 0 & 0 & 0 & 84.062 & 75.282 & 47,2 \\
+EDTPC & 159.374 & 30 & 1.176 & 0 & 0 & 0 & 158.168 & 99,2 \\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Fonte:} PNAD Contínua -- IBGE; microdados anuais de 2025 (visita A1); cálculos da auditoria amostral.
+\textbf{Nota:} atribuição sequencial na primeira etapa de saída; potencialmente elegíveis = após faixa etária e força de trabalho. ``Zero orig.'' e ``Ausente orig.'' referem-se ao estado do rendimento no arquivo original (os zeros foram recodificados para ausente pelo pipeline). ``Outros rend.'' agrupa negativos, não finitos e estados indeterminados. A ETRPC é construída no domicílio: perdas por invalidação domiciliar integram a coluna ``Dom.\ inválido''. Critérios de elegibilidade diferem entre conceitos; retenção sobre os potencialmente elegíveis. Contagens amostrais não ponderadas.
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Amostra final por ano e conceito -- universo de 25 a 64 anos na força de trabalho, 2012--2025}
+\label{tab:apendiceB_serie_n}
+\footnotesize
+\begin{tabular}{rrrrrr}
+\toprule
+Ano & ETP & ETT & ETF & ETRPC & EDTPC \\
+\midrule
+2012 & 143.752 & 143.958 & 149.508 & 58.247 & 159.815 \\
+2013 & 150.162 & 150.348 & 156.325 & 62.158 & 166.737 \\
+2014 & 153.934 & 154.134 & 159.982 & 63.095 & 170.356 \\
+2015 & 151.819 & 152.026 & 158.348 & 62.569 & 169.905 \\
+2016 & 150.840 & 151.018 & 157.493 & 62.411 & 170.848 \\
+2017 & 147.725 & 147.938 & 154.763 & 62.103 & 169.624 \\
+2018 & 146.572 & 146.811 & 153.376 & 63.032 & 167.877 \\
+2019 & 145.861 & 146.113 & 152.676 & 64.023 & 166.552 \\
+2020 & 109.321 & 109.448 & 117.974 & 45.025 & 127.624 \\
+2021 & 105.998 & 106.081 & 112.208 & 43.482 & 122.438 \\
+2022 & 127.093 & 127.249 & 132.199 & 58.280 & 140.916 \\
+2023 & 130.397 & 130.548 & 135.469 & 62.857 & 143.516 \\
+2024 & 133.861 & 134.022 & 138.541 & 66.044 & 145.609 \\
+2025 & 146.768 & 146.947 & 151.388 & 75.282 & 158.168 \\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Fonte:} PNAD Contínua -- IBGE (visita A1 em 2012--2019 e 2022--2025; A5 em 2020--2021); cálculos da auditoria amostral.
+\textbf{Nota:} contagens amostrais não ponderadas; diferenças entre anos são descritivas.
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Retenção amostral sobre a base anual (\%), por ano e conceito}
+\label{tab:apendiceB_retencao}
+\footnotesize
+\begin{tabular}{rrrrrr}
+\toprule
+Ano & ETP & ETT & ETF & ETRPC & EDTPC \\
+\midrule
+2012 & 32,2 & 32,2 & 33,5 & 13,0 & 35,8 \\
+2013 & 32,6 & 32,6 & 33,9 & 13,5 & 36,2 \\
+2014 & 33,1 & 33,1 & 34,4 & 13,6 & 36,6 \\
+2015 & 33,1 & 33,1 & 34,5 & 13,6 & 37,0 \\
+2016 & 32,8 & 32,9 & 34,3 & 13,6 & 37,2 \\
+2017 & 32,3 & 32,3 & 33,8 & 13,6 & 37,0 \\
+2018 & 32,4 & 32,4 & 33,9 & 13,9 & 37,1 \\
+2019 & 32,9 & 32,9 & 34,4 & 14,4 & 37,5 \\
+2020 & 30,8 & 30,8 & 33,2 & 12,7 & 35,9 \\
+2021 & 31,6 & 31,7 & 33,5 & 13,0 & 36,5 \\
+2022 & 33,7 & 33,8 & 35,1 & 15,5 & 37,4 \\
+2023 & 34,0 & 34,1 & 35,4 & 16,4 & 37,5 \\
+2024 & 35,1 & 35,1 & 36,3 & 17,3 & 38,1 \\
+2025 & 35,9 & 36,0 & 37,1 & 18,4 & 38,7 \\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Fonte:} PNAD Contínua -- IBGE; cálculos da auditoria amostral.
+\textbf{Nota:} retenção = amostra final / total de pessoas no Parquet anual. Percentuais ponderados (V1032) disponíveis no CSV da auditoria.
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Validação das contagens reproduzidas pela auditoria em relação à Tabela 4.2 da monografia (2025)}
+\label{tab:apendiceB_validacao}
+\footnotesize
+\begin{tabular}{lrrrl}
+\toprule
+Conceito & Publicado & Reproduzido & Diferença & Situação \\
+\midrule
+ETP & 146.768 & 146.768 & 0 & idêntico \\
+ETT & 146.947 & 146.947 & 0 & idêntico \\
+ETF & 151.388 & 151.388 & 0 & idêntico \\
+ETRPC & 75.282 & 75.282 & 0 & idêntico \\
+EDTPC & 158.168 & 158.168 & 0 & idêntico \\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Fonte:} Tabela 4.2 da monografia; reprodução independente da auditoria amostral.
+\textbf{Nota:} mesma elegibilidade do perfil de figuras: 25--64 anos, força de trabalho, raça válida, rendimento estritamente positivo e, na ETRPC, domicílio válido.
+\end{minipage}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Auditoria domiciliar da ETRPC -- 2025}
+\label{tab:apendiceB_domiciliar}
+\footnotesize
+\begin{tabular}{lr}
+\toprule
+Medida & Valor \\
+\midrule
+Domicílios com moradores elegíveis & 152.488 \\
+Com idade válida de todos os elegíveis & 152.488 \\
+Com ao menos um adulto de 14 anos ou mais & 152.488 \\
+Válidos para o cálculo da ETRPC & 50.391 \\
+Invalidados por idade & 0 \\
+Invalidados por ausência de adulto & 0 \\
+Invalidados por adulto sem rendimento & 102.097 \\
+Pessoas elegíveis em domicílios válidos & 114.561 \\
+Pessoas elegíveis em domicílios invalidados & 293.682 \\
+\bottomrule
+\end{tabular}
+
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Fonte:} PNAD Contínua -- IBGE; cálculos da auditoria amostral.
+\textbf{Nota:} regra do pipeline, sem imputação de renda zero: a ETRPC fica ausente para o domicílio inteiro quando falta idade de qualquer morador elegível, não há adulto de 14 anos ou mais, ou algum adulto elegível não possui rendimento efetivo de todos os trabalhos positivo e observado. Causas atribuídas por prioridade idade > ausência de adulto > rendimento; subcausas e distribuição do número de adultos por domicílio nos CSVs da auditoria.
+\end{minipage}
+\end{table}
+
+% ---------------------------------------------------------------------------
+% Parágrafo interpretativo (rascunho para revisão; contagens de 2025, universo A):
+%
+% Em 2025, a retenção final sobre a base anual varia de 18,4\% (ETRPC) a 38,7\% (EDTPC). Entre os potencialmente elegíveis,
+% dominam, em ETP/ETT, os rendimentos originalmente ausentes; na ETRPC, a invalidação
+% domiciliar por adulto elegível sem rendimento positivo observado é a causa dominante,
+% explicando a amostra substancialmente menor que a da EDTPC, cujo valor domiciliar
+% per capita (VD5002) é produzido pelo IBGE. Interpretação descritiva, sem atribuição
+% causal.
+

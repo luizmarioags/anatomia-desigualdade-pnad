@@ -1,0 +1,25 @@
+{
+  "arquivos_de_entrada": [
+    {
+      "arquivo": "R(2).zip",
+      "bytes": 21574,
+      "sha256": "e592e5d846cfd18a82c4d7e3a881dba685accc962442ed7e61163a0a3058e971",
+      "scripts_R": 14
+    },
+    {
+      "arquivo": "replicacao_paper.zip",
+      "bytes": 51594,
+      "sha256": "08045594681365b330fbc57b98ecf4c1c5cd327b2466fcd1bad9f0dca4b9ccc6",
+      "scripts_R": 21
+    },
+    {
+      "arquivo": "Graficos_Capitulo_R_Stata_Com_Dados.zip",
+      "bytes": 71519,
+      "sha256": "ca4b2074aa0fef8a4f9fbd088c978eb2232867de7054bb683f1ce0b3d91dd095",
+      "scripts_R": 1
+    }
+  ],
+  "pdf_metodologia": "TCC_Autonomia_Intro_Ref_Methods(6).pdf",
+  "execucao_no_servidor_realizada": false,
+  "motivo": "R nao instalado e microdados indisponiveis"
+}

@@ -1,0 +1,14 @@
+[2026-11-21 15:34:29] SENSIBILIDADE (NAO OFICIAL): lonely_psu=adjust; anos=2025
+[2026-11-21 15:34:29] Destino isolado: \\storage6/usuarios/CGDTI/IpeaDataLab/projetos/Luiz_Bcadastro_Matheus/pnad_modular_package/TCC_PNAD_2026/PNAD_Taylor_Repo/outputs/sensibilidade_lonely/adjust
+[2026-11-21 15:34:29] Testes sinteticos: modo lonely_psu=adjust
+[2026-11-21 15:34:29] Iniciando testes sinteticos de decomposicao e gradientes...
+[2026-11-21 15:34:29] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 15:34:29] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 15:34:29] Testes sinteticos aprovados: chaves deflator (incluindo erros), formulas, identidades, gradientes e survey.
+[2026-11-21 15:34:29] Ano 2025: lendo dados originais da PNAD...
+[2026-11-21 15:34:33] Ano 2025: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 15:34:36] Ano 2025: codificacao ocupacional: 145776 / 146974 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2025.csv
+[2026-11-21 15:47:49] Todos os 3550 pontos em comum coincidem com o CSV principal.
+[2026-11-21 15:47:49] ATENCAO: adjust e average vieram de VERSOES de codigo diferentes.
+[2026-11-21 15:47:49] Refaca ambos os cenarios com esta versao antes de comparar EPs.
+[2026-11-21 15:47:49] SENSIBILIDADE finalizada. CSV principal NAO foi alterado.

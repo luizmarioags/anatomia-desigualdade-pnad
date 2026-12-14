@@ -1,0 +1,356 @@
+﻿ano,perfil,renda,dominio,painel,n_dominio,n_renda_positiva,n_grupo_observado
+2022,"monografia","ETP","Brasil","Brasil",309359,154531,154486
+2022,"monografia","ETP","UF","RO",5149,2658,2658
+2022,"monografia","ETP","UF","AC",5669,2506,2506
+2022,"monografia","ETP","UF","AM",8415,3978,3978
+2022,"monografia","ETP","UF","RR",3421,1796,1796
+2022,"monografia","ETP","UF","PA",10974,5199,5199
+2022,"monografia","ETP","UF","AP",2495,1350,1350
+2022,"monografia","ETP","UF","TO",4548,2444,2444
+2022,"monografia","ETP","UF","MA",19408,7489,7489
+2022,"monografia","ETP","UF","PI",7314,2984,2983
+2022,"monografia","ETP","UF","CE",15024,6264,6264
+2022,"monografia","ETP","UF","RN",6374,2659,2659
+2022,"monografia","ETP","UF","PB",8440,3635,3635
+2022,"monografia","ETP","UF","PE",12551,5300,5297
+2022,"monografia","ETP","UF","AL",12587,5176,5176
+2022,"monografia","ETP","UF","SE",5706,2546,2545
+2022,"monografia","ETP","UF","BA",15232,6419,6415
+2022,"monografia","ETP","UF","MG",23645,12513,12513
+2022,"monografia","ETP","UF","ES",11116,5991,5989
+2022,"monografia","ETP","UF","RJ",21926,11031,11027
+2022,"monografia","ETP","UF","SP",24654,14048,14031
+2022,"monografia","ETP","UF","PR",17113,9693,9691
+2022,"monografia","ETP","UF","SC",19984,11873,11868
+2022,"monografia","ETP","UF","RS",16857,8785,8784
+2022,"monografia","ETP","UF","MS",6627,3929,3929
+2022,"monografia","ETP","UF","MT",7880,4770,4768
+2022,"monografia","ETP","UF","GO",10641,6205,6205
+2022,"monografia","ETP","UF","DF",5609,3290,3287
+2022,"monografia","ETT","Brasil","Brasil",309359,154711,154666
+2022,"monografia","ETT","UF","RO",5149,2664,2664
+2022,"monografia","ETT","UF","AC",5669,2508,2508
+2022,"monografia","ETT","UF","AM",8415,3981,3981
+2022,"monografia","ETT","UF","RR",3421,1796,1796
+2022,"monografia","ETT","UF","PA",10974,5208,5208
+2022,"monografia","ETT","UF","AP",2495,1350,1350
+2022,"monografia","ETT","UF","TO",4548,2444,2444
+2022,"monografia","ETT","UF","MA",19408,7501,7501
+2022,"monografia","ETT","UF","PI",7314,2998,2997
+2022,"monografia","ETT","UF","CE",15024,6271,6271
+2022,"monografia","ETT","UF","RN",6374,2662,2662
+2022,"monografia","ETT","UF","PB",8440,3638,3638
+2022,"monografia","ETT","UF","PE",12551,5303,5300
+2022,"monografia","ETT","UF","AL",12587,5178,5178
+2022,"monografia","ETT","UF","SE",5706,2559,2558
+2022,"monografia","ETT","UF","BA",15232,6428,6424
+2022,"monografia","ETT","UF","MG",23645,12535,12535
+2022,"monografia","ETT","UF","ES",11116,5995,5993
+2022,"monografia","ETT","UF","RJ",21926,11035,11031
+2022,"monografia","ETT","UF","SP",24654,14052,14035
+2022,"monografia","ETT","UF","PR",17113,9703,9701
+2022,"monografia","ETT","UF","SC",19984,11880,11875
+2022,"monografia","ETT","UF","RS",16857,8819,8818
+2022,"monografia","ETT","UF","MS",6627,3933,3933
+2022,"monografia","ETT","UF","MT",7880,4773,4771
+2022,"monografia","ETT","UF","GO",10641,6206,6206
+2022,"monografia","ETT","UF","DF",5609,3291,3288
+2022,"monografia","ETF","Brasil","Brasil",309359,235307,235246
+2022,"monografia","ETF","UF","RO",5149,3779,3779
+2022,"monografia","ETF","UF","AC",5669,3850,3850
+2022,"monografia","ETF","UF","AM",8415,5811,5811
+2022,"monografia","ETF","UF","RR",3421,2379,2379
+2022,"monografia","ETF","UF","PA",10974,7760,7760
+2022,"monografia","ETF","UF","AP",2495,1780,1780
+2022,"monografia","ETF","UF","TO",4548,3527,3527
+2022,"monografia","ETF","UF","MA",19408,13420,13420
+2022,"monografia","ETF","UF","PI",7314,5432,5431
+2022,"monografia","ETF","UF","CE",15024,10969,10969
+2022,"monografia","ETF","UF","RN",6374,4681,4680
+2022,"monografia","ETF","UF","PB",8440,6316,6316
+2022,"monografia","ETF","UF","PE",12551,9139,9135
+2022,"monografia","ETF","UF","AL",12587,9212,9212
+2022,"monografia","ETF","UF","SE",5706,4312,4311
+2022,"monografia","ETF","UF","BA",15232,11267,11263
+2022,"monografia","ETF","UF","MG",23645,18646,18645
+2022,"monografia","ETF","UF","ES",11116,8687,8685
+2022,"monografia","ETF","UF","RJ",21926,16649,16643
+2022,"monografia","ETF","UF","SP",24654,19502,19480
+2022,"monografia","ETF","UF","PR",17113,13615,13612
+2022,"monografia","ETF","UF","SC",19984,16504,16496
+2022,"monografia","ETF","UF","RS",16857,13742,13741
+2022,"monografia","ETF","UF","MS",6627,5292,5292
+2022,"monografia","ETF","UF","MT",7880,6273,6271
+2022,"monografia","ETF","UF","GO",10641,8472,8472
+2022,"monografia","ETF","UF","DF",5609,4291,4286
+2022,"monografia","HTRPC","Brasil","Brasil",376678,94303,94275
+2022,"monografia","HTRPC","UF","RO",6323,1540,1540
+2022,"monografia","HTRPC","UF","AC",7357,1224,1224
+2022,"monografia","HTRPC","UF","AM",11067,1886,1886
+2022,"monografia","HTRPC","UF","RR",4488,953,953
+2022,"monografia","HTRPC","UF","PA",13948,2775,2775
+2022,"monografia","HTRPC","UF","AP",3208,707,707
+2022,"monografia","HTRPC","UF","TO",5574,1526,1526
+2022,"monografia","HTRPC","UF","MA",24794,3644,3644
+2022,"monografia","HTRPC","UF","PI",8957,1493,1493
+2022,"monografia","HTRPC","UF","CE",18076,3206,3206
+2022,"monografia","HTRPC","UF","RN",7679,1257,1257
+2022,"monografia","HTRPC","UF","PB",10319,2074,2074
+2022,"monografia","HTRPC","UF","PE",15435,2738,2735
+2022,"monografia","HTRPC","UF","AL",15785,2628,2628
+2022,"monografia","HTRPC","UF","SE",7101,1402,1401
+2022,"monografia","HTRPC","UF","BA",18500,3705,3701
+2022,"monografia","HTRPC","UF","MG",28134,8105,8105
+2022,"monografia","HTRPC","UF","ES",13442,3966,3966
+2022,"monografia","HTRPC","UF","RJ",25575,6394,6392
+2022,"monografia","HTRPC","UF","SP",29199,9174,9162
+2022,"monografia","HTRPC","UF","PR",20535,6633,6633
+2022,"monografia","HTRPC","UF","SC",23896,8649,8648
+2022,"monografia","HTRPC","UF","RS",19694,6330,6328
+2022,"monografia","HTRPC","UF","MS",8148,2747,2747
+2022,"monografia","HTRPC","UF","MT",9847,3394,3393
+2022,"monografia","HTRPC","UF","GO",12810,4069,4069
+2022,"monografia","HTRPC","UF","DF",6787,2084,2082
+2022,"monografia","EDTPC","Brasil","Brasil",376678,371224,371138
+2022,"monografia","EDTPC","UF","RO",6323,6162,6162
+2022,"monografia","EDTPC","UF","AC",7357,7153,7153
+2022,"monografia","EDTPC","UF","AM",11067,10927,10927
+2022,"monografia","EDTPC","UF","RR",4488,4388,4388
+2022,"monografia","EDTPC","UF","PA",13948,13728,13728
+2022,"monografia","EDTPC","UF","AP",3208,3181,3181
+2022,"monografia","EDTPC","UF","TO",5574,5520,5520
+2022,"monografia","EDTPC","UF","MA",24794,24326,24326
+2022,"monografia","EDTPC","UF","PI",8957,8877,8876
+2022,"monografia","EDTPC","UF","CE",18076,17865,17865
+2022,"monografia","EDTPC","UF","RN",7679,7614,7613
+2022,"monografia","EDTPC","UF","PB",10319,10199,10198
+2022,"monografia","EDTPC","UF","PE",15435,15186,15178
+2022,"monografia","EDTPC","UF","AL",15785,15589,15589
+2022,"monografia","EDTPC","UF","SE",7101,7014,7012
+2022,"monografia","EDTPC","UF","BA",18500,18112,18108
+2022,"monografia","EDTPC","UF","MG",28134,27776,27773
+2022,"monografia","EDTPC","UF","ES",13442,13209,13206
+2022,"monografia","EDTPC","UF","RJ",25575,25152,25144
+2022,"monografia","EDTPC","UF","SP",29199,28805,28776
+2022,"monografia","EDTPC","UF","PR",20535,20276,20270
+2022,"monografia","EDTPC","UF","SC",23896,23600,23590
+2022,"monografia","EDTPC","UF","RS",19694,19329,19327
+2022,"monografia","EDTPC","UF","MS",8148,8080,8080
+2022,"monografia","EDTPC","UF","MT",9847,9731,9728
+2022,"monografia","EDTPC","UF","GO",12810,12696,12696
+2022,"monografia","EDTPC","UF","DF",6787,6729,6724
+2022,"figuras","ETP","Brasil","Brasil",142379,127127,127093
+2022,"figuras","ETP","UF","RO",2407,2192,2192
+2022,"figuras","ETP","UF","AC",2364,2088,2088
+2022,"figuras","ETP","UF","AM",3981,3299,3299
+2022,"figuras","ETP","UF","RR",1580,1475,1475
+2022,"figuras","ETP","UF","PA",5012,4252,4252
+2022,"figuras","ETP","UF","AP",1255,1124,1124
+2022,"figuras","ETP","UF","TO",2077,1943,1943
+2022,"figuras","ETP","UF","MA",6999,6114,6114
+2022,"figuras","ETP","UF","PI",2995,2457,2456
+2022,"figuras","ETP","UF","CE",5807,5172,5172
+2022,"figuras","ETP","UF","RN",2615,2258,2258
+2022,"figuras","ETP","UF","PB",3439,3047,3047
+2022,"figuras","ETP","UF","PE",5152,4411,4411
+2022,"figuras","ETP","UF","AL",4742,4216,4216
+2022,"figuras","ETP","UF","SE",2504,2109,2108
+2022,"figuras","ETP","UF","BA",6620,5355,5351
+2022,"figuras","ETP","UF","MG",11344,10228,10228
+2022,"figuras","ETP","UF","ES",5523,4980,4979
+2022,"figuras","ETP","UF","RJ",10419,9262,9259
+2022,"figuras","ETP","UF","SP",12603,11511,11496
+2022,"figuras","ETP","UF","PR",8471,7862,7860
+2022,"figuras","ETP","UF","SC",10193,9672,9670
+2022,"figuras","ETP","UF","RS",8315,7233,7232
+2022,"figuras","ETP","UF","MS",3424,3217,3217
+2022,"figuras","ETP","UF","MT",4079,3877,3875
+2022,"figuras","ETP","UF","GO",5440,5048,5048
+2022,"figuras","ETP","UF","DF",3019,2725,2723
+2022,"figuras","ETP","sexo","Homens",79803,72920,72904
+2022,"figuras","ETP","sexo","Mulheres",62576,54207,54189
+2022,"figuras","ETP","faixa_etaria","25-34 anos",39769,34625,34615
+2022,"figuras","ETP","faixa_etaria","35-44 anos",44055,39674,39664
+2022,"figuras","ETP","faixa_etaria","45-54 anos",36004,32567,32559
+2022,"figuras","ETP","faixa_etaria","55-64 anos",22551,20261,20255
+2022,"figuras","ETP","superior","Sem superior completo",111722,98194,98175
+2022,"figuras","ETP","superior","Superior completo",30657,28933,28918
+2022,"figuras","ETP","ocupacao","Administração, serviços e operação",47737,46307,46292
+2022,"figuras","ETP","ocupacao","Agropecuária, ofícios e ocupações elementares",54849,50282,50274
+2022,"figuras","ETP","ocupacao","Direção, profissões e técnicos",29853,29515,29504
+2022,"figuras","ETP","posicao","Assalariados",85448,83971,83949
+2022,"figuras","ETP","posicao","Autônomos e empregadores",45326,43156,43144
+2022,"figuras","ETP","area","Rural",31883,26650,26648
+2022,"figuras","ETP","area","Urbana",110496,100477,100445
+2022,"figuras","ETT","Brasil","Brasil",142379,127283,127249
+2022,"figuras","ETT","UF","RO",2407,2198,2198
+2022,"figuras","ETT","UF","AC",2364,2090,2090
+2022,"figuras","ETT","UF","AM",3981,3302,3302
+2022,"figuras","ETT","UF","RR",1580,1475,1475
+2022,"figuras","ETT","UF","PA",5012,4261,4261
+2022,"figuras","ETT","UF","AP",1255,1124,1124
+2022,"figuras","ETT","UF","TO",2077,1943,1943
+2022,"figuras","ETT","UF","MA",6999,6124,6124
+2022,"figuras","ETT","UF","PI",2995,2470,2469
+2022,"figuras","ETT","UF","CE",5807,5178,5178
+2022,"figuras","ETT","UF","RN",2615,2260,2260
+2022,"figuras","ETT","UF","PB",3439,3050,3050
+2022,"figuras","ETT","UF","PE",5152,4414,4414
+2022,"figuras","ETT","UF","AL",4742,4218,4218
+2022,"figuras","ETT","UF","SE",2504,2117,2116
+2022,"figuras","ETT","UF","BA",6620,5362,5358
+2022,"figuras","ETT","UF","MG",11344,10246,10246
+2022,"figuras","ETT","UF","ES",5523,4984,4983
+2022,"figuras","ETT","UF","RJ",10419,9265,9262
+2022,"figuras","ETT","UF","SP",12603,11513,11498
+2022,"figuras","ETT","UF","PR",8471,7871,7869
+2022,"figuras","ETT","UF","SC",10193,9679,9677
+2022,"figuras","ETT","UF","RS",8315,7264,7263
+2022,"figuras","ETT","UF","MS",3424,3220,3220
+2022,"figuras","ETT","UF","MT",4079,3880,3878
+2022,"figuras","ETT","UF","GO",5440,5049,5049
+2022,"figuras","ETT","UF","DF",3019,2726,2724
+2022,"figuras","ETT","sexo","Homens",79803,73016,73000
+2022,"figuras","ETT","sexo","Mulheres",62576,54267,54249
+2022,"figuras","ETT","faixa_etaria","25-34 anos",39769,34651,34641
+2022,"figuras","ETT","faixa_etaria","35-44 anos",44055,39726,39716
+2022,"figuras","ETT","faixa_etaria","45-54 anos",36004,32615,32607
+2022,"figuras","ETT","faixa_etaria","55-64 anos",22551,20291,20285
+2022,"figuras","ETT","superior","Sem superior completo",111722,98333,98314
+2022,"figuras","ETT","superior","Superior completo",30657,28950,28935
+2022,"figuras","ETT","ocupacao","Administração, serviços e operação",47737,46330,46315
+2022,"figuras","ETT","ocupacao","Agropecuária, ofícios e ocupações elementares",54849,50396,50388
+2022,"figuras","ETT","ocupacao","Direção, profissões e técnicos",29853,29534,29523
+2022,"figuras","ETT","posicao","Assalariados",85448,84005,83983
+2022,"figuras","ETT","posicao","Autônomos e empregadores",45326,43257,43245
+2022,"figuras","ETT","area","Rural",31883,26741,26739
+2022,"figuras","ETT","area","Urbana",110496,100542,100510
+2022,"figuras","ETF","Brasil","Brasil",142379,132233,132199
+2022,"figuras","ETF","UF","RO",2407,2257,2257
+2022,"figuras","ETF","UF","AC",2364,2170,2170
+2022,"figuras","ETF","UF","AM",3981,3564,3564
+2022,"figuras","ETF","UF","RR",1580,1502,1502
+2022,"figuras","ETF","UF","PA",5012,4529,4529
+2022,"figuras","ETF","UF","AP",1255,1161,1161
+2022,"figuras","ETF","UF","TO",2077,1977,1977
+2022,"figuras","ETF","UF","MA",6999,6411,6411
+2022,"figuras","ETF","UF","PI",2995,2685,2684
+2022,"figuras","ETF","UF","CE",5807,5391,5391
+2022,"figuras","ETF","UF","RN",2615,2381,2381
+2022,"figuras","ETF","UF","PB",3439,3192,3192
+2022,"figuras","ETF","UF","PE",5152,4681,4681
+2022,"figuras","ETF","UF","AL",4742,4410,4410
+2022,"figuras","ETF","UF","SE",2504,2279,2278
+2022,"figuras","ETF","UF","BA",6620,5868,5864
+2022,"figuras","ETF","UF","MG",11344,10594,10594
+2022,"figuras","ETF","UF","ES",5523,5149,5148
+2022,"figuras","ETF","UF","RJ",10419,9603,9600
+2022,"figuras","ETF","UF","SP",12603,11803,11788
+2022,"figuras","ETF","UF","PR",8471,8028,8026
+2022,"figuras","ETF","UF","SC",10193,9812,9810
+2022,"figuras","ETF","UF","RS",8315,7603,7602
+2022,"figuras","ETF","UF","MS",3424,3273,3273
+2022,"figuras","ETF","UF","MT",4079,3930,3928
+2022,"figuras","ETF","UF","GO",5440,5169,5169
+2022,"figuras","ETF","UF","DF",3019,2811,2809
+2022,"figuras","ETF","sexo","Homens",79803,74256,74240
+2022,"figuras","ETF","sexo","Mulheres",62576,57977,57959
+2022,"figuras","ETF","faixa_etaria","25-34 anos",39769,36013,36003
+2022,"figuras","ETF","faixa_etaria","35-44 anos",44055,41191,41181
+2022,"figuras","ETF","faixa_etaria","45-54 anos",36004,33689,33681
+2022,"figuras","ETF","faixa_etaria","55-64 anos",22551,21340,21334
+2022,"figuras","ETF","superior","Sem superior completo",111722,102898,102879
+2022,"figuras","ETF","superior","Superior completo",30657,29335,29320
+2022,"figuras","ETF","ocupacao","Administração, serviços e operação",47737,46801,46786
+2022,"figuras","ETF","ocupacao","Agropecuária, ofícios e ocupações elementares",54849,52031,52023
+2022,"figuras","ETF","ocupacao","Direção, profissões e técnicos",29853,29617,29606
+2022,"figuras","ETF","posicao","Assalariados",85448,84422,84400
+2022,"figuras","ETF","posicao","Autônomos e empregadores",45326,43940,43928
+2022,"figuras","ETF","area","Rural",31883,28716,28714
+2022,"figuras","ETF","area","Urbana",110496,103517,103485
+2022,"figuras","ETRPC","Brasil","Brasil",142280,58297,58280
+2022,"figuras","ETRPC","UF","RO",2407,919,919
+2022,"figuras","ETRPC","UF","AC",2363,742,742
+2022,"figuras","ETRPC","UF","AM",3978,1111,1111
+2022,"figuras","ETRPC","UF","RR",1578,591,591
+2022,"figuras","ETRPC","UF","PA",5009,1594,1594
+2022,"figuras","ETRPC","UF","AP",1255,428,428
+2022,"figuras","ETRPC","UF","TO",2077,918,918
+2022,"figuras","ETRPC","UF","MA",6998,2067,2067
+2022,"figuras","ETRPC","UF","PI",2995,852,852
+2022,"figuras","ETRPC","UF","CE",5799,1936,1936
+2022,"figuras","ETRPC","UF","RN",2613,798,798
+2022,"figuras","ETRPC","UF","PB",3433,1243,1243
+2022,"figuras","ETRPC","UF","PE",5151,1719,1719
+2022,"figuras","ETRPC","UF","AL",4741,1596,1596
+2022,"figuras","ETRPC","UF","SE",2500,828,827
+2022,"figuras","ETRPC","UF","BA",6610,2227,2223
+2022,"figuras","ETRPC","UF","MG",11341,4993,4993
+2022,"figuras","ETRPC","UF","ES",5521,2493,2493
+2022,"figuras","ETRPC","UF","RJ",10411,4304,4303
+2022,"figuras","ETRPC","UF","SP",12589,5866,5858
+2022,"figuras","ETRPC","UF","PR",8466,4084,4084
+2022,"figuras","ETRPC","UF","SC",10191,5426,5426
+2022,"figuras","ETRPC","UF","RS",8305,3938,3937
+2022,"figuras","ETRPC","UF","MS",3424,1719,1719
+2022,"figuras","ETRPC","UF","MT",4076,2091,2090
+2022,"figuras","ETRPC","UF","GO",5439,2554,2554
+2022,"figuras","ETRPC","UF","DF",3010,1260,1259
+2022,"figuras","ETRPC","sexo","Homens",79778,29239,29232
+2022,"figuras","ETRPC","sexo","Mulheres",62502,29058,29048
+2022,"figuras","ETRPC","faixa_etaria","25-34 anos",39756,18040,18036
+2022,"figuras","ETRPC","faixa_etaria","35-44 anos",44029,17589,17583
+2022,"figuras","ETRPC","faixa_etaria","45-54 anos",35977,13588,13586
+2022,"figuras","ETRPC","faixa_etaria","55-64 anos",22518,9080,9075
+2022,"figuras","ETRPC","superior","Sem superior completo",111628,42686,42675
+2022,"figuras","ETRPC","superior","Superior completo",30652,15611,15605
+2022,"figuras","ETRPC","ocupacao","Administração, serviços e operação",47705,22129,22121
+2022,"figuras","ETRPC","ocupacao","Agropecuária, ofícios e ocupações elementares",54784,20192,20187
+2022,"figuras","ETRPC","ocupacao","Direção, profissões e técnicos",29851,15514,15510
+2022,"figuras","ETRPC","posicao","Assalariados",85356,38477,38469
+2022,"figuras","ETRPC","posicao","Autônomos e empregadores",45319,19812,19803
+2022,"figuras","ETRPC","area","Rural",31871,9906,9906
+2022,"figuras","ETRPC","area","Urbana",110409,48391,48374
+2022,"figuras","EDTPC","Brasil","Brasil",142280,140950,140916
+2022,"figuras","EDTPC","UF","RO",2407,2378,2378
+2022,"figuras","EDTPC","UF","AC",2363,2330,2330
+2022,"figuras","EDTPC","UF","AM",3978,3946,3946
+2022,"figuras","EDTPC","UF","RR",1578,1563,1563
+2022,"figuras","EDTPC","UF","PA",5009,4951,4951
+2022,"figuras","EDTPC","UF","AP",1255,1249,1249
+2022,"figuras","EDTPC","UF","TO",2077,2066,2066
+2022,"figuras","EDTPC","UF","MA",6998,6929,6929
+2022,"figuras","EDTPC","UF","PI",2995,2985,2984
+2022,"figuras","EDTPC","UF","CE",5799,5763,5763
+2022,"figuras","EDTPC","UF","RN",2613,2598,2598
+2022,"figuras","EDTPC","UF","PB",3433,3418,3418
+2022,"figuras","EDTPC","UF","PE",5151,5091,5091
+2022,"figuras","EDTPC","UF","AL",4741,4712,4712
+2022,"figuras","EDTPC","UF","SE",2500,2480,2479
+2022,"figuras","EDTPC","UF","BA",6610,6511,6507
+2022,"figuras","EDTPC","UF","MG",11341,11231,11231
+2022,"figuras","EDTPC","UF","ES",5521,5450,5449
+2022,"figuras","EDTPC","UF","RJ",10411,10286,10283
+2022,"figuras","EDTPC","UF","SP",12589,12470,12455
+2022,"figuras","EDTPC","UF","PR",8466,8407,8405
+2022,"figuras","EDTPC","UF","SC",10191,10143,10141
+2022,"figuras","EDTPC","UF","RS",8305,8131,8130
+2022,"figuras","EDTPC","UF","MS",3424,3405,3405
+2022,"figuras","EDTPC","UF","MT",4076,4058,4056
+2022,"figuras","EDTPC","UF","GO",5439,5410,5410
+2022,"figuras","EDTPC","UF","DF",3010,2989,2987
+2022,"figuras","EDTPC","sexo","Homens",79778,78954,78937
+2022,"figuras","EDTPC","sexo","Mulheres",62502,61996,61979
+2022,"figuras","EDTPC","faixa_etaria","25-34 anos",39756,39392,39382
+2022,"figuras","EDTPC","faixa_etaria","35-44 anos",44029,43659,43650
+2022,"figuras","EDTPC","faixa_etaria","45-54 anos",35977,35596,35588
+2022,"figuras","EDTPC","faixa_etaria","55-64 anos",22518,22303,22296
+2022,"figuras","EDTPC","superior","Sem superior completo",111628,110422,110403
+2022,"figuras","EDTPC","superior","Superior completo",30652,30528,30513
+2022,"figuras","EDTPC","ocupacao","Administração, serviços e operação",47705,47595,47581
+2022,"figuras","EDTPC","ocupacao","Agropecuária, ofícios e ocupações elementares",54784,54346,54338
+2022,"figuras","EDTPC","ocupacao","Direção, profissões e técnicos",29851,29818,29807
+2022,"figuras","EDTPC","posicao","Assalariados",85356,85197,85176
+2022,"figuras","EDTPC","posicao","Autônomos e empregadores",45319,44985,44973
+2022,"figuras","EDTPC","area","Rural",31871,31392,31390
+2022,"figuras","EDTPC","area","Urbana",110409,109558,109526

@@ -1,0 +1,12 @@
+Package: PNADTheilTaylor
+Type: Project
+Title: Decomposicao de Theil e Linearizacao de Taylor na PNAD Continua
+Version: 0.1.0
+Authors@R: person("Equipe", "Pesquisa", role = c("aut", "cre"), email = "nao-informado@example.invalid")
+Description: Repositorio de scripts R para leitura auditada dos microdados anuais da PNAD,
+    decomposicao aditiva de Theil T e L, estimativa da variancia pelo desenho complexo
+    por linearizacao de Taylor e graficos comparaveis aos da monografia.
+License: MIT
+Encoding: UTF-8
+Imports: data.table, arrow, survey, readxl, ggplot2, ggthemes, patchwork
+Suggests: sf, geobr, svglite

@@ -1,0 +1,51 @@
+﻿figura,string_esperada,encontrada,acentuacao_preservada
+f01_conceitos,Desigualdade e participação intragrupo — 2025,TRUE,TRUE
+f01_conceitos,Cinco conceitos de renda,TRUE,TRUE
+f01_conceitos,Intervalos de confiança de 95%,TRUE,TRUE
+f02_trajetorias,Trajetórias do Theil T e da parcela interna,TRUE,TRUE
+f02_trajetorias,A5 em 2020–2021,TRUE,TRUE
+f02_trajetorias,não são testes de tendência,TRUE,TRUE
+f03_cinco_series,Participação intragrupo por conceito de renda,TRUE,TRUE
+f03_cinco_series,eixo percentual ampliado,TRUE,TRUE
+f04a_escolaridade,"Escolaridade — ETT, 2025",TRUE,TRUE
+f04a_escolaridade,Decomposição racial em cada categoria do recorte,TRUE,TRUE
+f04b_grupamentos_ocupacionais,"Grupamentos ocupacionais — ETT, 2025",TRUE,TRUE
+f04b_grupamentos_ocupacionais,Decomposição racial dentro de cada grupamento ocupacional,TRUE,TRUE
+f04b_grupamentos_ocupacionais,Nota: três agrupamentos analíticos dos grupamentos oficiais do IBGE.,TRUE,TRUE
+f04b_grupamentos_ocupacionais,"Direção, profissões e",TRUE,TRUE
+f04b_grupamentos_ocupacionais,técnicos,TRUE,TRUE
+f04b_grupamentos_ocupacionais,"Administração, serviços",TRUE,TRUE
+f04b_grupamentos_ocupacionais,e operação,TRUE,TRUE
+f04b_grupamentos_ocupacionais,"Agropecuária, ofícios e",TRUE,TRUE
+f04b_grupamentos_ocupacionais,ocupações elementares,TRUE,TRUE
+f04b_qualificacao,"Grupamentos ocupacionais — ETT, 2025",TRUE,TRUE
+f04b_qualificacao,Nota: três agrupamentos analíticos dos grupamentos oficiais do IBGE.,TRUE,TRUE
+f05a_sexo,"Sexo — ETT, 2025",TRUE,TRUE
+f05a_sexo,Homens,TRUE,TRUE
+f05a_sexo,Mulheres,TRUE,TRUE
+f05b_faixa_etaria,"Faixas etárias — ETT, 2025",TRUE,TRUE
+f05b_faixa_etaria,25−34 anos,TRUE,TRUE
+f06a_posicao,"Posição no trabalho — ETT, 2025",TRUE,TRUE
+f06a_posicao,Autônomos e empregadores,TRUE,TRUE
+f06a_posicao,Assalariados,TRUE,TRUE
+f06b_area,"Área de residência — ETT, 2025",TRUE,TRUE
+f06b_area,Urbana,TRUE,TRUE
+f06b_area,Rural,TRUE,TRUE
+f07_mapa_2012,"Participação intragrupo por UF — ETT, 2012",TRUE,TRUE
+f07_mapa_2012,Até 92%,TRUE,TRUE
+f07_mapa_2012,partição incompleta em PI,TRUE,TRUE
+f07_mapa_2012,não o nível do Theil,TRUE,TRUE
+f07_mapa_2025,"Participação intragrupo por UF — ETT, 2025",TRUE,TRUE
+f07_mapa_2025,Até 92%,TRUE,TRUE
+f07_mapa_2025,partição racial completa nas 27 UFs,TRUE,TRUE
+f07_mapas_2012_2025,Participação intragrupo por UF — renda de todos os trabalhos,TRUE,TRUE
+f07_mapas_2012_2025,Até 92%,TRUE,TRUE
+f07_mapas_2012_2025,2012 — partição incompleta em PI,TRUE,TRUE
+f07_mapas_2012_2025,2025 — partição racial completa,TRUE,TRUE
+f08_uf_incerteza,"Participação intragrupo por unidade da Federação — ETT, 2025",TRUE,TRUE
+f08_uf_incerteza,"Brasil: 93,38%",TRUE,TRUE
+f08_uf_incerteza,Ordenação descritiva; diferenças não testadas,TRUE,TRUE
+f09_theil_l,Participação intragrupo: comparação Theil T × Theil L — 2025,TRUE,TRUE
+f09_theil_l,Theil T,TRUE,TRUE
+f09_theil_l,Theil L,TRUE,TRUE
+f09_theil_l,mesma amostra positiva,TRUE,TRUE

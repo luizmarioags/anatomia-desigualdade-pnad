@@ -1,0 +1,9 @@
+﻿categoria,valor
+estratos no desenho amostral,819
+UPAs no desenho amostral,12699
+estratos originalmente unitarios (1 UPA no desenho),6
+UPAs em estratos originalmente unitarios,6
+estratos com >=2 UPAs no desenho e 0 UPAs no dominio,0
+estratos com >=2 UPAs no desenho e apenas 1 UPA no dominio (unitarios apenas no dominio),0
+estratos com >=2 UPAs no desenho e >=2 UPAs no dominio,813
+UPAs contribuintes do dominio (analise ETT/figuras),12685

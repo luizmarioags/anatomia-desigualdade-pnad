@@ -1,0 +1,33 @@
+Escolaridade — ETT, 2025
+Decomposição racial em cada categoria do recorte; 25–64 anos na força de trabalho. Não é decomposição ENTRE categorias.
+
+
+
+
+                                                                                                         96,84%
+
+
+
+
+Sem superior completo
+
+
+
+
+                                                                                                                  97,07%
+
+
+
+
+Superior completo
+
+
+                        0.0    0.1                    0.2               0.3   0.4            96.5                97.0                97.5
+                                                 Índice de Theil T                                   Parcela dentro dos grupos (%)
+
+
+                                            Entre            Dentro   Total
+
+
+Intervalos de confiança de 95% por linearização de Taylor.
+

@@ -1,0 +1,11 @@
+﻿conceito,n_reproduzido,n_oficial_pipeline,n_publicado_tabela_4_2,diferenca,status
+"ETP",146768,146768,146768,0,"identico"
+"ETT",146947,146947,146947,0,"identico"
+"ETF",151388,151388,151388,0,"identico"
+"ETRPC",75282,75282,75282,0,"identico"
+"EDTPC",158168,158168,158168,0,"identico"
+"ETP",176644,176644,NA,NA,"referencia_perfil_monografia"
+"ETT",176851,176851,NA,NA,"referencia_perfil_monografia"
+"ETF",265479,265479,NA,NA,"referencia_perfil_monografia"
+"EDTPC",402347,402347,NA,NA,"referencia_perfil_monografia"
+"HTRPC",119063,119063,NA,NA,"referencia_perfil_monografia"

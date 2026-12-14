@@ -1,0 +1,5 @@
+﻿codigo_vd4007,descricao_ibge,rotulo_dominio,n_amostral,populacao_ponderada
+1,Empregado (IBGE),Assalariados,99183,56731364
+2,Trabalhador domestico (IBGE),Autonomos e empregadores,7111,3952237
+3,Conta propria (IBGE),Autonomos e empregadores,40636,21385883
+4,Militar/estatutario (IBGE),FORA dos dominios de posicao (f06a),17,6168

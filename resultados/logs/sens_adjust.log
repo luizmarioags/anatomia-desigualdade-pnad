@@ -1,0 +1,20 @@
+     ano  perfil  renda      dominio n_estimativas EP_disponiveis EP_ausentes
+   <int>  <char> <char>       <char>         <int>          <int>       <int>
+1:  2025 figuras    ETT       Brasil            10             10           0
+2:  2025 figuras    ETT           UF           270            270           0
+3:  2025 figuras    ETT         sexo            20             20           0
+4:  2025 figuras    ETT faixa_etaria            40             40           0
+5:  2025 figuras    ETT     superior            20             20           0
+6:  2025 figuras    ETT     ocupacao            30             30           0
+7:  2025 figuras    ETT      posicao            20             20           0
+8:  2025 figuras    ETT         area            20             20           0
+   percentual_EP
+           <num>
+1:           100
+2:           100
+3:           100
+4:           100
+5:           100
+6:           100
+7:           100
+8:           100

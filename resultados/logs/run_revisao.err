@@ -1,0 +1,50 @@
+[2026-11-21 12:38:54] Iniciando testes sinteticos de decomposicao e gradientes...
+[2026-11-21 12:38:54] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 12:38:54] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 12:38:54] Testes sinteticos aprovados: chaves deflator (incluindo erros), formulas, identidades, gradientes e survey.
+[2026-11-21 12:38:54] Ano 2012: lendo dados originais da PNAD...
+[2026-11-21 12:38:59] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 12:39:02] Ano 2012: codificacao ocupacional: 142790 / 143958 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2012.csv
+[2026-11-21 12:51:09] Ano 2013: lendo dados originais da PNAD...
+[2026-11-21 12:51:12] Ano 2013: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 12:51:14] Ano 2013: codificacao ocupacional: 149022 / 150348 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2013.csv
+[2026-11-21 13:03:25] Ano 2014: lendo dados originais da PNAD...
+[2026-11-21 13:03:28] Ano 2014: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 13:03:31] Ano 2014: codificacao ocupacional: 152534 / 154134 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2014.csv
+[2026-11-21 13:15:15] Ano 2015: lendo dados originais da PNAD...
+[2026-11-21 13:15:18] Ano 2015: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 13:15:20] Ano 2015: codificacao ocupacional: 150627 / 152026 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2015.csv
+[2026-11-21 13:26:59] Ano 2016: lendo dados originais da PNAD...
+[2026-11-21 13:27:02] Ano 2016: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 13:27:05] Ano 2016: codificacao ocupacional: 149616 / 151026 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2016.csv
+[2026-11-21 13:39:01] Ano 2017: lendo dados originais da PNAD...
+[2026-11-21 13:39:04] Ano 2017: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 13:39:07] Ano 2017: codificacao ocupacional: 146573 / 147954 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2017.csv
+[2026-11-21 13:52:02] Ano 2018: lendo dados originais da PNAD...
+[2026-11-21 13:52:04] Ano 2018: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 13:52:07] Ano 2018: codificacao ocupacional: 145397 / 146827 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2018.csv
+[2026-11-21 14:05:26] Ano 2019: lendo dados originais da PNAD...
+[2026-11-21 14:05:29] Ano 2019: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 14:05:31] Ano 2019: codificacao ocupacional: 144829 / 146132 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2019.csv
+[2026-11-21 14:18:51] Ano 2020: lendo dados originais da PNAD...
+[2026-11-21 14:18:53] Ano 2020: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 14:18:55] Ano 2020: codificacao ocupacional: 108333 / 109459 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2020.csv
+[2026-11-21 14:30:32] Ano 2021: lendo dados originais da PNAD...
+[2026-11-21 14:30:35] Ano 2021: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 14:30:37] Ano 2021: codificacao ocupacional: 105174 / 106097 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2021.csv
+[2026-11-21 14:41:11] Ano 2022: lendo dados originais da PNAD...
+[2026-11-21 14:41:13] Ano 2022: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 14:41:15] Ano 2022: codificacao ocupacional: 126260 / 127283 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2022.csv
+[2026-11-21 14:52:10] Ano 2023: lendo dados originais da PNAD...
+[2026-11-21 14:52:12] Ano 2023: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 14:52:15] Ano 2023: codificacao ocupacional: 129548 / 130584 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2023.csv
+[2026-11-21 15:03:47] Ano 2024: lendo dados originais da PNAD...
+[2026-11-21 15:03:51] Ano 2024: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 15:03:53] Ano 2024: codificacao ocupacional: 132983 / 134048 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2024.csv
+[2026-11-21 15:15:46] Ano 2025: lendo dados originais da PNAD...
+[2026-11-21 15:15:48] Ano 2025: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 15:15:50] Ano 2025: codificacao ocupacional: 145776 / 146974 elegiveis com categoria. Conferir auditoria/ocupacoes_codigos_2025.csv
+[2026-11-21 15:30:19] Malha indisponivel: IOError: Failed to open local file 'C:/Users/B03531~1/AppData/Local/Temp/2/Rtmpeegef6/geobr/metadata_geobr_gpkg.parquet'. Detail: [Windows error 3] The system cannot find the path specified.
+
+There were 11 warnings (use warnings() to see them)
+[2026-11-21 15:30:19] Processamento finalizado. Novos resultados:\\storage6/usuarios/CGDTI/IpeaDataLab/projetos/Luiz_Bcadastro_Matheus/pnad_modular_package/TCC_PNAD_2026/PNAD_Taylor_Repo/outputs

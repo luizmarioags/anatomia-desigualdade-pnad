@@ -1,0 +1,60 @@
+[2026-11-19 20:45:38] Iniciando testes sinteticos de decomposicao e gradientes...
+[2026-11-19 20:45:39] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 20:45:39] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 20:45:39] Testes sinteticos aprovados: chaves deflator (incluindo erros), formulas, identidades, gradientes e survey.
+[2026-11-19 20:45:39] Ano 2012: lendo dados originais da PNAD...
+[2026-11-19 20:45:43] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 20:52:38] Ano 2013: lendo dados originais da PNAD...
+[2026-11-19 20:52:40] Ano 2013: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:00:45] Ano 2014: lendo dados originais da PNAD...
+[2026-11-19 21:00:47] Ano 2014: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:09:17] Ano 2015: lendo dados originais da PNAD...
+[2026-11-19 21:09:20] Ano 2015: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:18:08] Ano 2016: lendo dados originais da PNAD...
+[2026-11-19 21:18:10] Ano 2016: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:26:59] Ano 2017: lendo dados originais da PNAD...
+[2026-11-19 21:27:01] Ano 2017: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:35:40] Ano 2018: lendo dados originais da PNAD...
+[2026-11-19 21:35:44] Ano 2018: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:45:11] Ano 2019: lendo dados originais da PNAD...
+[2026-11-19 21:45:13] Ano 2019: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 21:53:23] Ano 2020: lendo dados originais da PNAD...
+[2026-11-19 21:53:25] Ano 2020: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 22:01:47] Ano 2021: lendo dados originais da PNAD...
+[2026-11-19 22:01:49] Ano 2021: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 22:04:24] Ano 2022: lendo dados originais da PNAD...
+[2026-11-19 22:04:26] Ano 2022: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 22:12:22] Ano 2023: lendo dados originais da PNAD...
+[2026-11-19 22:12:24] Ano 2023: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 22:15:14] Ano 2024: lendo dados originais da PNAD...
+[2026-11-19 22:15:16] Ano 2024: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-19 22:21:22] Ano 2025: lendo dados originais da PNAD...
+[2026-11-19 22:21:24] Ano 2025: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+ℹ Using year/date 2022
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ C:\Users\B03531855158/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+[2026-11-19 22:25:36] Processamento finalizado. Novos resultados:\\storage6/usuarios/CGDTI/IpeaDataLab/projetos/Luiz_Bcadastro_Matheus/pnad_modular_package/TCC_PNAD_2026/PNAD_Taylor_Repo/outputs

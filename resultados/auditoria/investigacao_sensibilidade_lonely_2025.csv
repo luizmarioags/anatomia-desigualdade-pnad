@@ -1,0 +1,3 @@
+﻿tipo,indicador,valor,EP,avisos,metodo_lonely
+"T","parcela_dentro_pct",93.3771646844296,NA,"EP_nao_identificavel;svytotal: Stratum (1620020) has only one PSU at stage 1","fail"
+"T","parcela_dentro_pct",93.3771646844296,0.327702697708185,"","adjust"

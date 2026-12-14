@@ -1,0 +1,4 @@
+data_dir: \\storage6/usuarios/CGDTI/IpeaDataLab/projetos/Luiz_Bcadastro_Matheus/pnad_modular_package/TCC_PNAD_2026/Data/Anual/Parquet Files
+deflator: \\storage6\usuarios\CGDTI\IpeaDataLab\projetos\Luiz_Bcadastro_Matheus\pnad_modular_package\TCC_PNAD_2026\Data\Anual\Docs\deflator_PNADC_2025.xls
+lonely_psu: adjust
+verificar pesos: TRUE

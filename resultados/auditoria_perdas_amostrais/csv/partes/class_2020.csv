@@ -1,0 +1,21 @@
+﻿ano,universo,conceito,fonte_origem,escopo,n,n_positivo,n_zero_original,n_ausente_original,n_negativo,n_nao_finito,n_zero_atual,pct_zero_original,pct_ausente_original
+2020,"A (figuras)","ETP","VD4017","base_total",355436,129213,5484,220739,0,0,0,1.54289379803959,62.1037261279105
+2020,"A (figuras)","ETP","VD4017","potencialmente_elegiveis",129377,109332,4235,15810,0,0,0,3.27337934872504,12.2201009452994
+2020,"A (figuras)","ETT","VD4020","base_total",355436,129366,5364,220706,0,0,0,1.5091324457849,62.0944417560405
+2020,"A (figuras)","ETT","VD4020","potencialmente_elegiveis",129377,109459,4131,15787,0,0,0,3.19299411796533,12.2023234423429
+2020,"A (figuras)","ETF","VD4022","base_total",355436,215482,3050,136904,0,0,0,0.858101036473514,38.5172014089738
+2020,"A (figuras)","ETF","VD4022","potencialmente_elegiveis",129377,117986,2394,8997,0,0,0,1.85040617729581,6.95409539562674
+2020,"A (figuras)","ETRPC",NA,"base_total",355436,0,0,0,0,0,0,0,0
+2020,"A (figuras)","ETRPC",NA,"potencialmente_elegiveis",129299,0,0,0,0,0,0,0,0
+2020,"A (figuras)","EDTPC","VD5002","base_total",355436,347908,7402,126,0,0,0,2.08251274491048,0.0354494198674304
+2020,"A (figuras)","EDTPC","VD5002","potencialmente_elegiveis",129299,127639,1660,0,0,0,0,1.28384596941972,0
+2020,"B (monografia)","ETP","VD4017","base_total",355436,129213,5484,220739,0,0,0,1.54289379803959,62.1037261279105
+2020,"B (monografia)","ETP","VD4017","potencialmente_elegiveis",290886,129213,5484,156189,0,0,0,1.88527464367484,53.6942307295642
+2020,"B (monografia)","ETT","VD4020","base_total",355436,129366,5364,220706,0,0,0,1.5091324457849,62.0944417560405
+2020,"B (monografia)","ETT","VD4020","potencialmente_elegiveis",290886,129366,5364,156156,0,0,0,1.84402136919618,53.6828860790825
+2020,"B (monografia)","ETF","VD4022","base_total",355436,215482,3050,136904,0,0,0,0.858101036473514,38.5172014089738
+2020,"B (monografia)","ETF","VD4022","potencialmente_elegiveis",290886,213722,3050,74114,0,0,0,1.04852072633265,25.4787098725961
+2020,"B (monografia)","EDTPC","VD5002","base_total",355436,347908,7402,126,0,0,0,2.08251274491048,0.0354494198674304
+2020,"B (monografia)","EDTPC","VD5002","potencialmente_elegiveis",355310,347908,7402,0,0,0,0,2.08325124539135,0
+2020,"B (monografia)","HTRPC",NA,"base_total",355436,0,0,0,0,0,0,0,0
+2020,"B (monografia)","HTRPC",NA,"potencialmente_elegiveis",355310,0,0,0,0,0,0,0,0

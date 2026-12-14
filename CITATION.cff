@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Se você usar este repositório ou seus resultados, cite a monografia e a fonte dos microdados."
+title: "Anatomia da Desigualdade Brasileira — código e resultados (PNAD Contínua 2012–2025)"
+type: software
+authors:
+  - family-names: "Silva"
+    given-names: "Luiz Mario Andrade Gomes da"
+    affiliation: "Universidade de Brasília (UnB), FACE/ECO"
+identifiers:
+  - type: url
+    value: "https://github.com/<usuario>/anatomia-desigualdade-pnad"
+repository-code: "https://github.com/<usuario>/anatomia-desigualdade-pnad"
+abstract: >-
+  Pipeline R completo da monografia "Anatomia da Desigualdade Brasileira"
+  (UnB, 2026): construção das bases anuais em Parquet a partir dos microdados
+  oficiais da PNAD Contínua, tratamento (zeros→NA, deflação CO2/CO2e a preços
+  de 2025), agregação racial em três grupos, decomposição exata de Theil T e L
+  entre/dentro de grupos com erros-padrão por linearização de Taylor
+  (estratos/UPAs/pesos), figuras, mapas e tabelas, além das auditorias de
+  amostra. Adaptação de Galor & Wainstock (NBER w34558) ao Brasil.
+keywords:
+  - "desigualdade de renda"
+  - "decomposição de Theil"
+  - "desigualdade racial"
+  - "PNAD Contínua"
+  - "linearização de Taylor"
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "Anatomia da Desigualdade Brasileira"
+  authors:
+    - family-names: "Silva"
+      given-names: "Luiz Mario Andrade Gomes da"
+  year: 2026
+  institution: "Universidade de Brasília, Faculdade de Administração, Economia, Ciências Contábeis e Gestão de Políticas Públicas, Departamento de Economia"
+  department: "Ciências Econômicas"
+  month: 12

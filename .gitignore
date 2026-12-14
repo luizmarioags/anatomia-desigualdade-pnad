@@ -1,0 +1,33 @@
+# Artefatos de sessao R / IDE
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+*.Rout
+.Rapp.history
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dados brutos e derivados (inviaveis no Git; ver dados/README.md)
+dados/zip_files/*
+!dados/zip_files/.gitkeep
+dados/txt/*
+!dados/txt/.gitkeep
+dados/parquet_files/*
+!dados/parquet_files/.gitkeep
+
+# Saidas de novas execucoes (o snapshot da monografia vive em resultados/,
+# inclusive seus logs em resultados/logs/)
+outputs/
+outputs_construcao/
+
+# Cache e temporarios
+cache/
+*_cache/
+*.tmp
+*.partial*
+*.partial_*
+*.tmp_*

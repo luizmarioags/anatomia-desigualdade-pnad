@@ -1,0 +1,91 @@
+﻿conceito,campo,valor,referencia
+ETP,variavel_original,VD4017 — rendimento mensal habitual do trabalho principal (IBGE),R/02_prepare.R:85-138
+ETP,formula_exata,"clean_income(VD4017) × CO2e (deflator CO2e, precos de 2025)",R/02_prepare.R:85-138
+ETP,nivel_analise,individuo na forca de trabalho; universo monografia: 14+,R/02_prepare.R:85-138
+ETP,chave_identificacao,"individuo (Ano, Trimestre, UF, Estrato, UPA, V1008, V1014, V2007+ ordem)",R/02_prepare.R:85-138
+ETP,numerador,"rendimento habitual do trabalho principal, deflacionado",R/02_prepare.R:85-138
+ETP,denominador_moradores,nao se aplica (renda individual),R/02_prepare.R:85-138
+ETP,menores_14,nao aplicavel (renda individual),R/02_prepare.R:122-133
+ETP,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+ETP,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+ETP,n_amostral_figuras_2025,146.768,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETP,pop_ponderada_figuras_2025,82.009.925,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETP,n_amostral_monografia_2025,176.644,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETP,pop_ponderada_monografia_2025,99.321.870,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETP,parcela_dentro_T_2025_pct,"93,28%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETP,parcela_dentro_L_2025_pct,"92,34%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,variavel_original,VD4020 — rendimento mensal habitual de todos os trabalhos (IBGE),R/02_prepare.R:85-138
+ETT,formula_exata,clean_income(VD4020) × CO2e,R/02_prepare.R:85-138
+ETT,nivel_analise,individuo na forca de trabalho; universo monografia: 14+,R/02_prepare.R:85-138
+ETT,chave_identificacao,individuo,R/02_prepare.R:85-138
+ETT,numerador,"soma dos rendimentos habituais de todos os trabalhos, deflacionada",R/02_prepare.R:85-138
+ETT,denominador_moradores,nao se aplica (renda individual),R/02_prepare.R:85-138
+ETT,menores_14,nao aplicavel (renda individual),R/02_prepare.R:122-133
+ETT,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+ETT,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+ETT,n_amostral_figuras_2025,146.947,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,pop_ponderada_figuras_2025,82.075.652,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,n_amostral_monografia_2025,176.851,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,pop_ponderada_monografia_2025,99.398.839,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,parcela_dentro_T_2025_pct,"93,38%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETT,parcela_dentro_L_2025_pct,"92,46%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,variavel_original,"VD4022 — rendimento familiar mensal (todos os membros, IBGE)",R/02_prepare.R:85-138
+ETF,formula_exata,clean_income(VD4022) × CO2e,R/02_prepare.R:85-138
+ETF,nivel_analise,individuo (renda familiar atribuida ao respondente); universo monografia: 14+,R/02_prepare.R:85-138
+ETF,chave_identificacao,individuo,R/02_prepare.R:85-138
+ETF,numerador,"rendimento familiar declarado, deflacionado",R/02_prepare.R:85-138
+ETF,denominador_moradores,nao se aplica,R/02_prepare.R:85-138
+ETF,menores_14,nao aplicavel (renda individual),R/02_prepare.R:122-133
+ETF,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+ETF,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+ETF,n_amostral_figuras_2025,151.388,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,pop_ponderada_figuras_2025,84.254.311,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,n_amostral_monografia_2025,265.479,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,pop_ponderada_monografia_2025,139.412.587,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,parcela_dentro_T_2025_pct,"93,09%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETF,parcela_dentro_L_2025_pct,"91,80%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,variavel_original,construida pelo projeto a partir de VD4020 (todos os trabalhos),R/02_prepare.R:85-138
+ETRPC,formula_exata,por domicilio (elegivel V2005 01-16): ETRPC = sum(ETT[idade>=14]) / n_moradores_elegiveis,R/02_prepare.R:85-138
+ETRPC,nivel_analise,domicilio; atribuida a todos os moradores elegiveis (monografia: moradores de domicilios elegiveis),R/02_prepare.R:85-138
+ETRPC,chave_identificacao,id_dom = Ano_Trimestre_UF_UPA_V1008_V1014 (02_prepare.R:120-121),R/02_prepare.R:85-138
+ETRPC,numerador,soma das rendas (VD4020×CO2e) dos adultos 14+ do domicilio; NA se qualquer adulto nao investigado (sem imputar zero),R/02_prepare.R:85-138
+ETRPC,denominador_moradores,todos os moradores do domicilio elegivel (inclui menores de 14 anos),R/02_prepare.R:85-138
+ETRPC,menores_14,contam no denominador (per capita); sem renda ficticia atribuida,R/02_prepare.R:122-133
+ETRPC,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+ETRPC,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+ETRPC,n_amostral_figuras_2025,75.282,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,pop_ponderada_figuras_2025,44.778.778,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,n_amostral_monografia_2025,NA,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,pop_ponderada_monografia_2025,NA,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,parcela_dentro_T_2025_pct,"92,95%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+ETRPC,parcela_dentro_L_2025_pct,"92,21%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,variavel_original,VD5002 — rendimento domiciliar PER CAPITA EFETIVO oficial (IBGE),R/02_prepare.R:85-138
+EDTPC,formula_exata,clean_income(VD5002) × CO2e; NA quando domicilio nao elegivel (V2005),R/02_prepare.R:85-138
+EDTPC,nivel_analise,individuo em domicilio elegivel (V2005 01-16),R/02_prepare.R:85-138
+EDTPC,chave_identificacao,individuo + elegibilidade domiciliar V2005,R/02_prepare.R:85-138
+EDTPC,numerador,"rendimento domiciliar per capita efetivo do IBGE (inclui rendas nao-trabalho), deflacionado",R/02_prepare.R:85-138
+EDTPC,denominador_moradores,criterio oficial IBGE (domicilios particulares permanentes elegiveis),R/02_prepare.R:85-138
+EDTPC,menores_14,contam no denominador (per capita); sem renda ficticia atribuida,R/02_prepare.R:122-133
+EDTPC,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+EDTPC,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+EDTPC,n_amostral_figuras_2025,158.168,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,pop_ponderada_figuras_2025,87.696.398,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,n_amostral_monografia_2025,402.347,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,pop_ponderada_monografia_2025,209.733.923,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,parcela_dentro_T_2025_pct,"91,78%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+EDTPC,parcela_dentro_L_2025_pct,"90,78%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,variavel_original,construida pelo projeto a partir de VD4019 (habitual do trabalho principal),R/02_prepare.R:85-138
+HTRPC,formula_exata,por domicilio elegivel: HTRPC = sum(VD4019×CO2 dos adultos 14+) / n_moradores_elegiveis,R/02_prepare.R:85-138
+HTRPC,nivel_analise,domicilio (perfil monografia apenas; nao aparece nas figuras),R/02_prepare.R:85-138
+HTRPC,chave_identificacao,id_dom = Ano_Trimestre_UF_UPA_V1008_V1014,R/02_prepare.R:85-138
+HTRPC,numerador,soma das rendas habituais do trabalho principal (deflator CO2) dos adultos; NA se qualquer adulto nao investigado,R/02_prepare.R:85-138
+HTRPC,denominador_moradores,todos os moradores do domicilio elegivel,R/02_prepare.R:85-138
+HTRPC,menores_14,contam no denominador (per capita); sem renda ficticia atribuida,R/02_prepare.R:122-133
+HTRPC,tratamento_zero_ausente,clean_income audita zeros (flag_zero_original_*); 0 vira NA; ausentes preservados; sem imputacao; indices calculados apenas em rendas estritamente positivas (02_prepare.R),R/02_prepare.R:87-99 + 00_utility (clean_income)
+HTRPC,recorte_25_64,construcao domiciliar/individual ANTES do recorte analitico; o perfil 'figuras' aplica 25-64 anos apenas na etapa de dominios (04_process.R),R/02_prepare.R:175-178; R/04_process.R:58
+HTRPC,n_amostral_figuras_2025,nao usa (perfil monografia),"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,pop_ponderada_figuras_2025,nao usa (perfil monografia),"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,n_amostral_monografia_2025,119.063,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,pop_ponderada_monografia_2025,71.026.181,"decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,parcela_dentro_T_2025_pct,"92,37%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"
+HTRPC,parcela_dentro_L_2025_pct,"91,71%","decomposicoes_todos_anos.csv / cobertura_2025.csv / grupos_2025.csv (Brasil, ETT-equivalente do conceito)"

@@ -1,0 +1,36 @@
+                                                        Participação intragrupo: comparação Theil T × Theil L — 2025
+                                                             Cinco conceitos de renda • Amostras positivas; sem somar constantes ao logaritmo.
+
+
+
+
+ETP
+
+
+
+
+ETT
+
+
+
+
+ETF
+
+
+
+
+ETRPC
+
+
+
+
+EDTPC
+
+                   90                                             91                                          92                                              93    94
+                                                                                                     Parcela dentro (%)
+
+
+                                                                                                       Theil L         Theil T
+
+        Fonte: PNAD Contínua – IBGE. IC95%: linearização de Taylor. T e L usam a mesma amostra positiva de cada conceito; sensibilidades distributivas distintas.
+

@@ -1,0 +1,59 @@
+[2026-11-21 23:26:17] Iniciando testes das parcelas intragrupo por grupo...
+[2026-11-21 23:26:17] Testes das parcelas intragrupo aprovados: identidades, s_g*T_g / p_g*L_g, gradientes (diferencas centrais) e integracao survey.
+[2026-11-21 23:26:17] Ano 2012: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:26:23] Ano 2012: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:26:48] Ano 2012: 120 linhas (6 rendas x 3 grupos) em 31.1 s.
+[2026-11-21 23:26:49] Ano 2013: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:26:52] Ano 2013: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:27:19] Ano 2013: 120 linhas (6 rendas x 3 grupos) em 30 s.
+[2026-11-21 23:27:19] Ano 2014: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:27:22] Ano 2014: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:27:50] Ano 2014: 120 linhas (6 rendas x 3 grupos) em 30.3 s.
+[2026-11-21 23:27:50] Ano 2015: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:27:53] Ano 2015: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:28:19] Ano 2015: 120 linhas (6 rendas x 3 grupos) em 29.4 s.
+[2026-11-21 23:28:20] Ano 2016: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:28:23] Ano 2016: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:28:48] Ano 2016: 120 linhas (6 rendas x 3 grupos) em 28.6 s.
+[2026-11-21 23:28:49] Ano 2017: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:28:52] Ano 2017: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:29:18] Ano 2017: 120 linhas (6 rendas x 3 grupos) em 29 s.
+[2026-11-21 23:29:18] Ano 2018: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:29:21] Ano 2018: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:29:49] Ano 2018: 120 linhas (6 rendas x 3 grupos) em 30.5 s.
+[2026-11-21 23:29:49] Ano 2019: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:29:52] Ano 2019: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:30:20] Ano 2019: 120 linhas (6 rendas x 3 grupos) em 30.4 s.
+[2026-11-21 23:30:20] Ano 2020: parcelas intragrupo — lendo PNAD (visita A5)...
+[2026-11-21 23:30:22] Ano 2020: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:30:44] Ano 2020: 120 linhas (6 rendas x 3 grupos) em 24.4 s.
+[2026-11-21 23:30:45] Ano 2021: parcelas intragrupo — lendo PNAD (visita A5)...
+[2026-11-21 23:30:47] Ano 2021: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:31:09] Ano 2021: 120 linhas (6 rendas x 3 grupos) em 24.7 s.
+[2026-11-21 23:31:10] Ano 2022: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:31:12] Ano 2022: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:31:35] Ano 2022: 120 linhas (6 rendas x 3 grupos) em 25 s.
+[2026-11-21 23:31:35] Ano 2023: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:31:38] Ano 2023: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:32:03] Ano 2023: 120 linhas (6 rendas x 3 grupos) em 27.5 s.
+[2026-11-21 23:32:03] Ano 2024: parcelas intragrupo — lendo PNAD (visita A1)...
+[2026-11-21 23:32:06] Ano 2024: chave de deflator normalizada (integer/integer/integer); juntando por Ano, Trimestre e UF.
+[2026-11-21 23:32:30] Ano 2024: 120 linhas (6 rendas x 3 grupos) em 27.3 s.
+[2026-11-21 23:32:32] Consolidado: 1680 linhas, anos 2012-2025 -> parcelas_intragrupo_todos_anos.csv
+[2026-11-21 23:32:33] Validacao vs oficial: max |dif dentro| = 2.220446e-15; max |dif parcela pct| = 3.979039e-13 -> auditoria/validacao_parcelas_intragrupo.csv
+[2026-11-21 23:32:38] Figura f10_parcelas_intragrupo_figuras_T gravada (0 pontos sem IC95%).
+[2026-11-21 23:32:41] Figura f10_parcelas_intragrupo_figuras_L gravada (0 pontos sem IC95%).
+[2026-11-21 23:32:45] Figura f10_parcelas_intragrupo_monografia_T gravada (0 pontos sem IC95%).
+[2026-11-21 23:32:48] Figura f10_parcelas_intragrupo_monografia_L gravada (0 pontos sem IC95%).
+Warning messages:
+1: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'perfil figuras: 25–64 anos na força de trabalho • Theil T pondera cada grupo pela participação de renda (sₑ) • topo: pontos do índice; base: % do índice total' in 'mbcsToSbcs': for ₑ (U+2091)
+2: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'perfil figuras: 25–64 anos na força de trabalho • Theil L pondera cada grupo pela participação populacional (pₑ) • topo: pontos do índice; base: % do índice total' in 'mbcsToSbcs': for ₑ (U+2091)
+3: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'perfil monografia: rendas de trabalho 14+ e domiciliares dos moradores elegíveis • Theil T pondera cada grupo pela participação de renda (sₑ) • topo: pontos do índice; base: % do índice total' in 'mbcsToSbcs': for ₑ (U+2091)
+4: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'perfil monografia: rendas de trabalho 14+ e domiciliares dos moradores elegíveis • Theil L pondera cada grupo pela participação populacional (pₑ) • topo: pontos do índice; base: % do índice total' in 'mbcsToSbcs': for ₑ (U+2091)
+[2026-11-21 23:32:49] Parcelas figuras / ETT / Theil T — 2025:
+[2026-11-21 23:32:49] Parcelas monografia / HTRPC / Theil T — 2025:
+[2026-11-21 23:32:49] Parcelas intragrupo concluidas. Tabelas em \\storage6/usuarios/CGDTI/IpeaDataLab/projetos/Luiz_Bcadastro_Matheus/pnad_modular_package/TCC_PNAD_2026/PNAD_Taylor_Repo/outputs/tabelas; figuras em outputs/figuras/.

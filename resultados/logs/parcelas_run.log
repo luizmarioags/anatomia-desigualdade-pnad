@@ -1,0 +1,16 @@
+       grupo         indicador   valor     EP
+      <char>            <char>   <num>  <num>
+1:   Brancos      dentro_grupo  0.2957 0.0084
+2: Indigenas      dentro_grupo  0.0013 0.0002
+3:    Negros      dentro_grupo  0.1798 0.0080
+4:   Brancos parcela_grupo_pct 57.9188 1.0078
+5: Indigenas parcela_grupo_pct  0.2537 0.0468
+6:    Negros parcela_grupo_pct 35.2046 1.2775
+       grupo         indicador   valor     EP
+      <char>            <char>   <num>  <num>
+1:   Brancos      dentro_grupo  0.2650 0.0095
+2: Indigenas      dentro_grupo  0.0008 0.0001
+3:    Negros      dentro_grupo  0.1483 0.0048
+4:   Brancos parcela_grupo_pct 59.1028 0.9789
+5: Indigenas parcela_grupo_pct  0.1886 0.0280
+6:    Negros parcela_grupo_pct 33.0747 1.2461
